@@ -299,6 +299,7 @@
   <project path="vendor/qcom/opensource/thermal-engine" remote="lineage" name="android_vendor_qcom_opensource_thermal-engine" groups="qcom,kaanapali-vendor" />
   <project path="vendor/qcom/opensource/usb" remote="lineage" name="android_vendor_qcom_opensource_usb" groups="qcom,kaanapali-vendor" />
   <project path="vendor/qcom/opensource/vibrator" remote="lineage" name="android_vendor_qcom_opensource_vibrator" groups="qcom,kaanapali-vendor" />
+  <project path="vendor/st/opensource/keymaster" remote="lineage" name="android_vendor_st_opensource_keymaster" groups="qcom,kaanapali-vendor" />
 
   <!-- Tools -->
   <project path="lineage/scripts" remote="lineage" name="scripts" groups="tools" revision="main" />
