@@ -73,8 +73,11 @@
   <project path="packages/inputmethods/LeanbackIME" remote="lineage" name="android_packages_inputmethods_LeanbackIME" groups="pdk-fs" />
   <project path="packages/modules/adb" remote="lineage" name="android_packages_modules_adb" groups="pdk" />
   <project path="packages/modules/Bluetooth" remote="lineage" name="android_packages_modules_Bluetooth" groups="pdk" />
+  <project path="packages/modules/CellBroadcastService" remote="lineage" name="android_packages_modules_CellBroadcastService" groups="pdk" />
+  <project path="packages/modules/CrashRecovery" remote="lineage" name="android_packages_modules_CrashRecovery" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/modules/ImsMedia" remote="lineage" name="android_packages_modules_ImsMedia" groups="pdk" />
   <project path="packages/modules/IntentResolver" remote="lineage" name="android_packages_modules_IntentResolver" groups="pdk,sysui-studio" />
+  <project path="packages/modules/Media" remote="lineage" name="android_packages_modules_Media" groups="pdk" />
   <project path="packages/modules/NeuralNetworks" remote="lineage" name="android_packages_modules_NeuralNetworks" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/modules/Nfc" remote="lineage" name="android_packages_modules_Nfc" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/modules/Permission" remote="lineage" name="android_packages_modules_Permission" groups="pdk-cw-fs,pdk-fs" />
@@ -97,6 +100,7 @@
   <project path="packages/services/Mms" remote="lineage" name="android_packages_services_Mms" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/services/Telephony" remote="lineage" name="android_packages_services_Telephony" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/wallpapers/LivePicker" remote="lineage" name="android_packages_wallpapers_LivePicker" groups="pdk-fs" />
+  <project path="system/apex" remote="lineage" name="android_system_apex" groups="pdk" />
   <project path="system/bpf" remote="lineage" name="android_system_bpf" groups="pdk" />
   <project path="system/ca-certificates" remote="lineage" name="android_system_ca-certificates" groups="pdk" />
   <project path="system/chre" remote="lineage" name="android_system_chre" groups="pdk" />
