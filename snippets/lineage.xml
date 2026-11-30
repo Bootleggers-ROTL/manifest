@@ -114,6 +114,7 @@
   <project path="system/update_engine" remote="lineage" name="android_system_update_engine" groups="pdk" />
   <project path="system/usb" remote="lineage" name="android_system_usb" groups="pdk" />
   <project path="system/vold" remote="lineage" name="android_system_vold" groups="pdk" />
+  <project path="system/zygote" remote="lineage" name="android_system_zygote" groups="pdk" />
   <project path="trusty/user/base" remote="lineage" name="android_trusty_user_base" groups="trusty,pdk" />
 
   <!-- LineageOS additions -->
