@@ -15,7 +15,7 @@
   <project path="device/generic/goldfish" remote="lineage" name="android_device_generic_goldfish" groups="pdk" />
   <project path="device/google_car" remote="lineage" name="android_device_google_car" groups="device,pdk" />
   <project path="device/google/atv" remote="lineage" name="android_device_google_atv" groups="device,broadcom_pdk,generic_fs,pdk" />
-  <project path="device/lineage/sepolicy" remote="lineage"name="android_device_lineage_sepolicy" />
+  <project path="device/lineage/sepolicy" remote="lineage" name="android_device_lineage_sepolicy" />
   <project path="external/aac" remote="lineage" name="android_external_aac" groups="pdk" />
   <project path="external/avb" remote="lineage" name="android_external_avb" groups="pdk" />
   <project path="external/conscrypt" remote="lineage" name="android_external_conscrypt" groups="pdk" />
