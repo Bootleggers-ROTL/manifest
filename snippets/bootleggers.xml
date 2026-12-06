@@ -28,7 +28,7 @@
   <project path="manifest" remote="bootleggers" name="manifest" />
   <project path="packages/apps/BootlegDumpster" remote="bootleggers" name="packages_apps_BootlegDumpster" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
   <project path="packages/apps/Dialer" remote="bootleggers" name="packages_apps_Dialer" groups="pdk-fs" />
-  <project path="packages/apps/FaceUnlock" remote="gitlab" name="packages_apps_FaceUnlock" revision="wiribio" />
+  <project path="packages/apps/FaceUnlock" remote="gitlab" name="Bootleggers-ROTL/packages_apps_FaceUnlock" revision="wiribio" />
   <project path="packages/apps/FlipFlap" remote="bootleggers" name="packages_apps_FlipFlap" />
   <project path="packages/apps/Launcher3" remote="bootleggers" name="packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" />
   <project path="packages/apps/Settings" remote="bootleggers" name="packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
