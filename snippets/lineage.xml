@@ -76,6 +76,7 @@
   <project path="packages/modules/CellBroadcastService" remote="lineage" name="android_packages_modules_CellBroadcastService" groups="pdk" />
   <project path="packages/modules/CrashRecovery" remote="lineage" name="android_packages_modules_CrashRecovery" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/modules/ImsMedia" remote="lineage" name="android_packages_modules_ImsMedia" groups="pdk" />
+  <project path="packages/modules/ImsStack" remote="lineage" name="android_packages_modules_ImsStack" groups="pdk" />
   <project path="packages/modules/IntentResolver" remote="lineage" name="android_packages_modules_IntentResolver" groups="pdk,sysui-studio" />
   <project path="packages/modules/Media" remote="lineage" name="android_packages_modules_Media" groups="pdk" />
   <project path="packages/modules/NeuralNetworks" remote="lineage" name="android_packages_modules_NeuralNetworks" groups="pdk-cw-fs,pdk-fs" />
