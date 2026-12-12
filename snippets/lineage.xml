@@ -18,6 +18,7 @@
   <project path="device/lineage/sepolicy" remote="lineage" name="android_device_lineage_sepolicy" />
   <project path="external/aac" remote="lineage" name="android_external_aac" groups="pdk" />
   <project path="external/avb" remote="lineage" name="android_external_avb" groups="pdk" />
+  <project path="external/cldr" remote="lineage" name="android_external_cldr" groups="pdk" />
   <project path="external/conscrypt" remote="lineage" name="android_external_conscrypt" groups="pdk" />
   <project path="external/dng_sdk" remote="lineage" name="android_external_dng_sdk" groups="pdk" />
   <project path="external/dtc" remote="lineage" name="android_external_dtc" groups="pdk" />
@@ -25,6 +26,7 @@
   <project path="external/freetype" remote="lineage" name="android_external_freetype" groups="pdk" />
   <project path="external/gptfdisk" remote="lineage" name="android_external_gptfdisk" groups="pdk" />
   <project path="external/hplip" remote="lineage" name="android_external_hplip" groups="pdk" />
+  <project path="external/icu" remote="lineage" name="android_external_icu" groups="pdk" />
   <project path="external/libcupsfilters" remote="lineage" name="android_external_libcupsfilters" groups="pdk" />
   <project path="external/libhevc" remote="lineage" name="android_external_libhevc" groups="pdk" />
   <project path="external/libjxl" remote="lineage" name="android_external_libjxl" groups="pdk" />
@@ -54,6 +56,7 @@
   <project path="hardware/qcom/wlan" remote="lineage" name="android_hardware_qcom_wlan" groups="qcom,qcom_wlan,pdk-qcom" />
   <project path="hardware/st/nfc" remote="lineage" name="android_hardware_st_nfc" groups="pdk" />
   <project path="kernel/configs" remote="lineage" name="android_kernel_configs" groups="vts,pdk" />
+  <project path="libcore" remote="lineage" name="android_libcore" groups="pdk,sysui-studio" />
   <project path="packages/apps/Car/Settings" remote="lineage" name="android_packages_apps_Car_Settings" groups="pdk-fs,pdk-cw-tvc" />
   <project path="packages/apps/Car/SystemUI" remote="lineage" name="android_packages_apps_Car_SystemUI" groups="pdk-fs,pdk-cw-tvc" />
   <project path="packages/apps/CellBroadcastReceiver" remote="lineage" name="android_packages_apps_CellBroadcastReceiver" groups="pdk-cw-fs,pdk-fs" />
@@ -116,6 +119,7 @@
   <project path="system/memory/libion" remote="lineage" name="android_system_memory_libion" groups="pdk" />
   <project path="system/memory/libdmabufheap" remote="lineage" name="android_system_memory_libdmabufheap" groups="pdk" />
   <project path="system/security" remote="lineage" name="android_system_security" groups="pdk" />
+  <project path="system/timezone" remote="lineage" name="android_system_timezone" groups="pdk" />
   <project path="system/update_engine" remote="lineage" name="android_system_update_engine" groups="pdk" />
   <project path="system/usb" remote="lineage" name="android_system_usb" groups="pdk" />
   <project path="system/vold" remote="lineage" name="android_system_vold" groups="pdk" />
